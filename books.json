@@ -1,0 +1,26 @@
+{
+    "101": {
+        "book_id": "101",
+        "title": "Firefly Lane",
+        "author": "Kristin Hannah",
+        "available": true
+    },
+    "102": {
+        "book_id": "102",
+        "title": "Friendaholic",
+        "author": "Elizabeth Day",
+        "available": true
+    },
+    "103": {
+        "book_id": "103",
+        "title": "Pride and Prejudice",
+        "author": "Jane Austen",
+        "available": true
+    },
+    "104": {
+        "book_id": "104",
+        "title": "The Rosie Project",
+        "author": "Graeme Simsion",
+        "available": true
+    }
+}

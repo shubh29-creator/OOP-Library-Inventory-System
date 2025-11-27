@@ -1,0 +1,12 @@
+{
+    "1": {
+        "member_id": "1",
+        "name": "Shubham Goel",
+        "borrowed_books": []
+    },
+    "2": {
+        "member_id": "2",
+        "name": "Vishal Mittal",
+        "borrowed_books": []
+    }
+}
